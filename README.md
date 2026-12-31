@@ -64,7 +64,7 @@ Software Engineering in Computer Science · 2022 – 2027
 
 ## Awards
 
-| Year | Distinction | Competition |
+| Year | Distinction | Competition or program |
 | --- | --- | --- |
 | 2026 | First Prize | DEVDay Da Nang, Build with Codex · Son Tra – Beyond the Map |
 | 2026 | First Prize | APISI · EVIRA |
@@ -72,14 +72,10 @@ Software Engineering in Computer Science · 2022 – 2027
 | 2026 | Second Prize | PISI Startup Incubation Program · EVIRA |
 | 2026 | Encouragement Prize | ICT Community Innovation Hackathon · KSCAN |
 | 2026 | Encouragement Prize | Central Vietnam Korean Poetry Recitation and Literary Translation Contest |
+| 2026 | Encouragement Prize | Student Innovation and Entrepreneurship Competition (SIEC) · EVIRA |
+| 2026 | National Encouragement Prize | CYE Junior Vietnam · EVIRA |
+| 2026 | Selected for incubation | Da Nang Enterprise Incubator (DNES) · EVIRA |
 | 2025 | First Prize | VKU Best Web Design Competition · HireTab |
 | 2025 | Third Prize | AI for Life · HireTab |
+| 2025 | Promising Award | InTE Startup Competition, University of Da Nang · HireTab |
 | 2024 | Third Prize | VKU English Talent Competition |
-
-<details>
-<summary>Additional startup recognition</summary>
-
-- **2026** · EVIRA received encouragement awards at SIEC and CYE Junior Vietnam and joined the Da Nang Enterprise Incubator (DNES).
-- **2025** · HireTab received the Promising Award at the University of Da Nang’s InTE Startup Competition.
-
-</details>
