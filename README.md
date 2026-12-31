@@ -1,6 +1,6 @@
 ![Truong Cong Hoang Thanh — AI Engineer and Software Developer in Da Nang, Vietnam](./assets/profile.svg)
 
-[LinkedIn](https://www.linkedin.com/in/thanhtch/) · [Experience](#experience) · [Education](#education) · [Skills](#technical-skills) · [Projects](#projects) · [Research](#research) · [Awards](#awards)
+[**View web CV ↗**](https://thanhkira16.github.io/thanhkira16/) · [LinkedIn](https://www.linkedin.com/in/thanhtch/) · [Experience](#experience) · [Education](#education) · [Skills](#technical-skills) · [Projects](#projects) · [Research](#research) · [Awards](#awards)
 
 ## Professional profile
 
