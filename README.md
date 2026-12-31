@@ -31,7 +31,7 @@ My graduation project with **Ecomdy Media** earned **first prize at APISI 2026**
 | Project | What I worked on |
 | --- | --- |
 | [**ResiliChain AI**](https://github.com/thanhkira16/ResiliChain) | Agents flag supply risks for electric vehicle manufacturers, rank alternative suppliers and ask the procurement team to approve the next step in Telegram. **First runner-up** at the Agents, Everywhere global hackathon. |
-| **HireTab** | As AI engineer and project manager, I worked on CV matching, career guidance and live avatar interviews. **First prize** at VKU’s Best Web Design competition in 2025. |
+| [**HireTab**](https://github.com/dscdut/HireTab) | As AI engineer and project manager, I worked on CV matching, career guidance and live avatar interviews. **First prize** at VKU’s Best Web Design competition in 2025. |
 | **KSCAN** | I worked on identifying modified copies of Korean films, music and webtoons and collecting evidence for copyright reviews. **Encouragement Prize** at the ICT Community Innovation Hackathon 2026. |
 
 ## Accepted research
