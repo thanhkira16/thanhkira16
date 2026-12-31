@@ -22,3 +22,11 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding:30px 0;font-size
 @media(max-width:760px){body{padding:10px 0}header{position:static;padding:14px}nav{justify-content:flex-start;font-size:12px}nav a{padding:6px 0}.hero{display:block;padding:28px 18px 18px}.hero:before{background-position:center top;background-size:auto 310px}.eyebrow{font-size:11px}h1{font-size:10.7vw;margin:20px 0 74px}.intro{width:100%;padding:18px}.facts{display:grid;grid-template-columns:1fr 1fr;font-size:14px}.facts b{font-size:21px}article,.skill{grid-template-columns:1fr;gap:10px}.chapter{margin-top:34px}footer{font-size:14px}:root{scroll-padding-top:10px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}.hero:before{background:radial-gradient(ellipse at 70% 83%,#7d310e,transparent 48%)}}
 @media print{*{color:#111!important;background:none!important;border:0!important}header,footer,.facts,.hero:before,.intro a,small{display:none}body{width:100%;font-size:10pt;padding:0}.hero{margin:0;padding:0;min-height:0}.intro{width:50%;padding:0}h1{font-size:32pt;margin:8px 0}.intro h2,.chapter h2{font-size:16pt;margin:0}.chapter{margin-top:15px}.chapter h2{break-after:avoid}article,.skill{break-inside:avoid;margin:0;padding:6px 0;gap:10px;grid-template-columns:20% 27% 1fr}.skill{grid-template-columns:30% 1fr}h3{font-size:11pt}.tag{font-size:8pt}#projects{break-before:page}}
+@media print{
+.hero{display:grid;grid-template-columns:46% 54%;align-items:start;gap:0}
+.intro{width:100%}.intro p{margin:6px 0}
+.intro::after{content:"github.com/thanhkira16   /   linkedin.com/in/thanhtch";font-size:8pt}
+.eyebrow{font-size:8pt}h1{font-size:27pt}
+#projects{margin-top:0}#projects article,#research article,#awards article{padding:4px 0;line-height:1.32}
+#awards article{padding:3px 0}article{grid-template-columns:19% 28% 1fr}h3{font-size:10pt}
+}
