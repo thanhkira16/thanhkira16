@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title">
-<title id="title">Trương Công Hoàng Thành, AI engineer and software developer in Da Nang, Vietnam</title>
+<title id="title">Truong Cong Hoang Thanh, AI engineer and software developer in Da Nang, Vietnam</title>
 <defs>
 <linearGradient id="bg"><stop stop-color="#08162b"/><stop offset="1" stop-color="#11274b"/></linearGradient>
 <linearGradient id="s"><stop stop-color="#55e6cf"/><stop offset=".55" stop-color="#68baff"/><stop offset="1" stop-color="#b595ff"/></linearGradient>
@@ -7,7 +7,7 @@
 <rect width="1200" height="310" rx="22" fill="#0b1c37"/>
 <g font-family="Arial, sans-serif">
 <text x="56" y="73" fill="#68e5ce" font-size="20" letter-spacing="4" font-weight="bold">DA NANG / VIETNAM</text>
-<text x="52" y="156" fill="#f5f8ff" font-size="53" font-weight="bold">Trương Công Hoàng Thành</text>
+<text x="52" y="156" fill="#f5f8ff" font-size="53" font-weight="bold">Truong Cong Hoang Thanh</text>
 <text x="55" y="216" font-size="30" fill="#bfd7f7">AI Engineer &amp; Software Developer</text>
 <rect x="56" y="256" width="68" height="5" fill="#64e5cf" rx="2"/>
 </g>

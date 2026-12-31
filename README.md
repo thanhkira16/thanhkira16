@@ -1,80 +1,85 @@
-![Trương Công Hoàng Thành — AI Engineer and Software Developer in Da Nang, Vietnam](./assets/profile.svg)
+![Truong Cong Hoang Thanh — AI Engineer and Software Developer in Da Nang, Vietnam](./assets/profile.svg)
 
-[LinkedIn](https://www.linkedin.com/in/thanhtch/) · [EVIRA demo](https://evira-ai-app.vercel.app/) · [Research projects](#research-projects) · [Applications](#selected-applications) · [Experience](#experience) · [Tools](#tools-i-use)
+[LinkedIn](https://www.linkedin.com/in/thanhtch/) · [Experience](#experience) · [Education](#education) · [Skills](#technical-skills) · [Projects](#projects) · [Research](#research) · [Awards](#awards)
 
-## Hi, I’m Thành 👋
+## Professional profile
 
-I build AI tools for people who work with video. One question guides my work on video ranking: **How can we spot a standout video from a creator with a small audience?** I compare each video with that creator’s earlier work, so a small channel can surface alongside a large one.
-
-I study software engineering at **Vietnam–Korea University of Information and Communication Technology (VKU)** in Da Nang. I also work in Korean and hold **TOPIK Level 5**.
-
-## Research projects
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/thanhkira16/ViBeautyHook"><img src="./assets/ViBeautyHook.svg" width="100%" alt="ViBeautyHook"/><br/><b>ViBeautyHook</b></a><p>What do the first five seconds tell us about a beauty video? We compare speech, on-screen text, visuals and sound across Vietnamese TikTok posts.</p><sub>Dataset · 22,750 posts</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/thanhkira16/SoCATS"><img src="./assets/SoCATS.svg" width="100%" alt="SoCATS"/><br/><b>SoCATS</b></a><p>Can a song stay on a chart while its artist disappears? We check whether forecasts for songs and artist credits agree across Southeast Asian music charts.</p><sub>Music charts · Forecasting</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/thanhkira16/video-engagement-ranking"><img src="./assets/video-engagement-ranking.svg" width="100%" alt="video-engagement-ranking"/><br/><b>Video Engagement Ranking</b></a><p>Does the same video rank highly by views, likes and likes per view? We compare YouTube and TikTok rankings across channels and within each creator’s work.</p><sub>Python · Ranking experiments</sub></td>
-</tr>
-</table>
-
-## Selected applications
-
-### [EVIRA](https://evira-ai-app.vercel.app/) · AI Engineer & Project Manager
-
-A seller can ask *“When did the host mention the price?”* and jump to the moment in a livestream. My team and I built EVIRA to connect spoken words, on-screen text and products with timestamps. Sellers can also compare video openings and use selected clips to draft their next ad.
-
-My graduation project with **Ecomdy Media** earned **first prize at APISI 2026** and a place in the **Da Nang Enterprise Incubator (DNES)**.
-
-`React` `NestJS` `FastAPI` `Supabase` `Docker` `RAG`
-
-| Project | What I worked on |
-| --- | --- |
-| [**ResiliChain AI**](https://github.com/thanhkira16/ResiliChain) | Agents flag supply risks for electric vehicle manufacturers, rank alternative suppliers and ask the procurement team to approve the next step in Telegram. **First runner-up** at the Agents, Everywhere global hackathon. |
-| [**HireTab**](https://github.com/dscdut/HireTab) | As AI engineer and project manager, I worked on CV matching, career guidance and live avatar interviews. **First prize** at VKU’s Best Web Design competition in 2025. |
-| **KSCAN** | I worked on identifying modified copies of Korean films, music and webtoons and collecting evidence for copyright reviews. **Encouragement Prize** at the ICT Community Innovation Hackathon 2026. |
-
-## Accepted research
-
-| Accepted at | Research question and contribution |
-| --- | --- |
-| **EAI AICON 2026** · Main Track | **What makes a video stand out for its creator?** We evaluated our Breakout Score on 135,460 TikTok videos from 4,717 creators. |
-| **DEFI 2026** | **What can the first five seconds tell us?** We annotated speech, text, sound and editing in 7,046 Vietnamese TikTok videos. Explore the [ViTIED-Hook dataset](https://github.com/thanhkira16/ViTIED-Hook). |
-| **DEFI 2026** | **What drives TikTok engagement?** We used LightGBM and SHAP to compare feature groups. Content style accounted for 59% of the model’s grouped feature importance. |
+I build web applications and machine learning systems, from data preparation and model evaluation to APIs and user interfaces. My experience includes leading frontend teams, managing AI projects and translating client requirements from Korean into development tasks.
 
 ## Experience
 
-**ANDVINA Co., Ltd.** · Developer · Da Nang · Start date: January 2027
+**Developer · ANDVINA Co., Ltd.**  
+Da Nang, Vietnam · Start date: January 2027
 
-**FPT Software Da Nang** · Korean Bridge Software Engineer Intern · Jun–Sep 2026  
-I discussed requirements with clients in Korean, explained them to developers and tracked delivery with the team.
+**Korean Bridge Software Engineer Intern · FPT Software**  
+Da Nang, Vietnam · June – September 2026
 
-**GDG On Campus, Da Nang University of Technology** · Frontend Lead · Sep 2025–Sep 2026  
-I mentored frontend developers and helped organize community events in Da Nang.
+- Clarified software requirements directly with clients in Korean and communicated them to the development team.
+- Tracked project progress and proposed solutions to issues that arose during development.
 
-## Tools I use
+**Frontend Lead · GDG On Campus, Da Nang University of Technology**  
+Da Nang, Vietnam · September 2025 – September 2026
+
+- Led the frontend team and mentored members in web development.
+- Helped organize community events for developers in Da Nang.
+
+## Education
+
+**Vietnam–Korea University of Information and Communication Technology (VKU)**  
+Software Engineering in Computer Science · 2022 – 2027
+
+- **GPA** 3.51/4.00 · Expected graduation in May 2027
+- **Korean proficiency** TOPIK Level 5
+- **International exchange** Korean Language and Cultural Camp, VKU, 2025
+
+## Technical skills
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python, TypeScript, JavaScript |
-| Web & APIs | React, Next.js, Node.js, NestJS, FastAPI |
-| AI & machine learning | LangGraph, LangChain, OpenAI APIs, XGBoost, Random Forest, SHAP |
-| Data & deployment | PostgreSQL, Supabase, Redis, Docker, AWS, Vercel, CI/CD |
+| Programming | Python, TypeScript, JavaScript |
+| Frontend & backend | React, Next.js, Node.js, NestJS, FastAPI |
+| Applied AI | Retrieval-augmented generation, LangGraph, LangChain, OpenAI APIs, n8n |
+| Machine learning | XGBoost, LightGBM, Random Forest, SHAP |
+| Data & infrastructure | PostgreSQL, Supabase, Redis, Docker, AWS, Vercel, CI/CD |
+
+## Projects
+
+| Project | Field | Contribution |
+| --- | --- | --- |
+| [**EVIRA**](https://evira-ai-app.vercel.app/) | E-commerce | Managed the project and built AI tools for video search, timestamped answers and ad creation with Ecomdy Media. |
+| [**HireTab**](https://github.com/dscdut/HireTab) | Recruitment | Managed the project and developed AI features for CV matching, career guidance and avatar interviews. |
+| **KSCAN** | Copyright protection | Worked on matching modified media to Korean films, music and webtoons and collecting evidence for review. |
+| [**ResiliChain AI**](https://github.com/thanhkira16/ResiliChain) | Supply chains | Built agents that flag supplier risk, rank alternatives and request approval from procurement teams. |
+| [**SoCATS**](https://github.com/thanhkira16/SoCATS) | Music analytics | Compared forecasts for songs and credited artists on weekly music charts in Southeast Asia. |
+| [**ViBeautyHook**](https://github.com/thanhkira16/ViBeautyHook) | Multimodal data | Combined speech, on-screen text, visual and audio features from the opening seconds of Vietnamese beauty videos. |
+| [**Video Engagement Ranking**](https://github.com/thanhkira16/video-engagement-ranking) | Machine learning | Evaluated how engagement metrics and comparison groups change video rankings on YouTube and TikTok. |
+
+## Research
+
+| Conference | Accepted work |
+| --- | --- |
+| **EAI AICON 2026** · Main Track | Evaluated a creator-relative score for identifying standout videos across 135,460 posts by 4,717 creators. |
+| **DEFI 2026** | Built [ViTIED-Hook](https://github.com/thanhkira16/ViTIED-Hook), a dataset of 7,046 Vietnamese TikTok videos, to study how opening cues relate to engagement. |
+| **DEFI 2026** | Used LightGBM and SHAP to study how content style, creator reach and video metadata contribute to engagement predictions. |
+
+## Awards
+
+| Year | Distinction | Competition |
+| --- | --- | --- |
+| 2026 | First Prize | DEVDay Da Nang, Build with Codex · Son Tra – Beyond the Map |
+| 2026 | First Prize | APISI · EVIRA |
+| 2026 | First Runner-up | Agents, Everywhere Global Hackathon · ResiliChain AI |
+| 2026 | Second Prize | PISI Startup Incubation Program · EVIRA |
+| 2026 | Encouragement Prize | ICT Community Innovation Hackathon · KSCAN |
+| 2026 | Encouragement Prize | Central Vietnam Korean Poetry Recitation and Literary Translation Contest |
+| 2025 | First Prize | VKU Best Web Design Competition · HireTab |
+| 2025 | Third Prize | AI for Life · HireTab |
+| 2024 | Third Prize | VKU English Talent Competition |
 
 <details>
-<summary><b>Education and other awards</b></summary>
+<summary>Additional startup recognition</summary>
 
-**VKU** · Software Engineering in Computer Science · 2022–2027  
-GPA **3.51/4.00** · Expected graduation **May 2027**
-
-- **First prize**, DEVDay Da Nang, Build with Codex (2026) for *Son Tra – Beyond the Map*.
-- **Second prize**, PISI 2026, and encouragement awards at SIEC and CYE Junior Vietnam for EVIRA.
-- **Third prize**, AI for Life 2025, and Promising Award at InTE 2025 for HireTab.
-- **Encouragement Prize**, Central Vietnam Korean Poetry Recitation & Literary Translation Contest (2026).
-- **Third prize**, VKU English Talent Competition (2024).
+- **2026** · EVIRA received encouragement awards at SIEC and CYE Junior Vietnam and joined the Da Nang Enterprise Incubator (DNES).
+- **2025** · HireTab received the Promising Award at the University of Da Nang’s InTE Startup Competition.
 
 </details>
-
----
-
-Interested in video analytics or Korean–Vietnamese software projects? [Let’s connect on LinkedIn.](https://www.linkedin.com/in/thanhtch/)
